@@ -39,11 +39,11 @@ jobs:
           enabled={'tarnum': set()}
           pins={
               'neutral-heroes': ('neutral-heroes','ea838ada3d0568c2204d00b170192d4ceba4c471',''),
-              'forge': ('forge','17be2181540806bc06b792512d46bd93e567c7bb',''),
+              'forge': ('forge','318fd50c21f3d48d624c51d823ec9aab08f27c61',''),
               'hota': ('horn-of-the-abyss','04b564bda713deb284188bc2ec1528365933e696',''),
-              'factory-creatures': ('factory-creatures','708fa2ed2bf6110466e355dee98fd34d3e592ece','factory-creatures'),
+              'factory-creatures': ('factory-creatures','d9620565a22b50238a7d2c2e5100a596dc8717b4','factory-creatures'),
               # Candidate from the Refugee migration PR, not the old release.
-              'refugee-town': ('refugee-town','094a465fa1be4232ca17365d74bb7a24bb7fc68b',''),
+              'refugee-town': ('refugee-town','ac8c4288fb8c2bde12323144ba10e449d6e24430',''),
           }
           if variant=='drifter':
               enabled['neutral-heroes']=set()
@@ -103,6 +103,7 @@ jobs:
           test "$rc" -eq 0
           grep -F 'All game content loaded' startup.log
           while IFS= read -r mod; do
+            [ -n "$mod" ] || continue
             grep -Fi "Loading mod: OK ($mod)" startup.log
           done < expected-mods.txt
           test ! -s error.log
