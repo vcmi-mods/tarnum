@@ -53,16 +53,40 @@
 			},
 			"bonuses" : {
 				"archMage2enchanter" : {
-					"subtype" : "archMage"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "archMage",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"mage2enchanter" : {
-					"subtype" : "mage"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "mage",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"monk2enchanter" : {
-					"subtype" : "monk"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "monk",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"zealot2enchanter" : {
-					"subtype" : "zealot"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "zealot",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		}

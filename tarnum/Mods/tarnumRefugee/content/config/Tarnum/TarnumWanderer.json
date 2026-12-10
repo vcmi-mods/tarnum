@@ -52,22 +52,46 @@
 			"bonuses" : {
 				"RFGCL7A1toRFGCL7B1" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "rfgcDragolem",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rfgcDragolem",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "rfgcAngraMainyu"
 				},
 				"RFGCL7B1toRFGCL7A1" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "rfgcAngraMainyu",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rfgcAngraMainyu",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "rfgcDragolem"
 				},
 				"RFGCL7A2toRFGCL7B2" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "rfgcDragolemUp",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rfgcDragolemUp",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "rfgcAhriman"
 				},
 				"RFGCL7B2toRFGCL7A2" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "rfgcAhriman",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rfgcAhriman",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "rfgcDragolemUp"
 				}
 			}

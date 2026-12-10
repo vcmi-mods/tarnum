@@ -57,16 +57,40 @@
 			},
 			"bonuses" : {
 				"archer2sharpshooter" : {
-					"subtype" : "archer"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "archer",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"grandElf2sharpshooter" : {
-					"subtype" : "grandElf"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "grandElf",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"marksman2sharpshooter" : {
-					"subtype" : "marksman"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "marksman",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"woodElf2sharpshooter" : {
-					"subtype" : "woodElf"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		}

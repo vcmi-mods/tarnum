@@ -51,38 +51,43 @@
 				},
 				"cost" : 0,
 				"description" : "{Whiteout}\r\n\r\nFor three turns all enemy units have -25% to Attack, Defence, Speed and Damage.",
-				"effects" : {
-					"damageBoth" : {
-						"type" : "CREATURE_DAMAGE",
-						"val" : -25,
-						"subtype" : "creatureDamageBoth",
-						"valueType" : "PERCENT_TO_ALL",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"primarySkillA" : {
-						"type" : "PRIMARY_SKILL",
-						"subtype" : "attack",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -25,
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"primarySkillD" : {
-						"type" : "PRIMARY_SKILL",
-						"subtype" : "defence",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -25,
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"stacksSpeed" : {
-						//						"addInfo" : 0,
-						"type" : "STACKS_SPEED",
-						"val" : -25,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 4
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"damageBoth" : {
+								"type" : "CREATURE_DAMAGE",
+								"val" : -25,
+								"subtype" : "creatureDamageBoth",
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"primarySkillA" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "attack",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -25,
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"primarySkillD" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -25,
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"stacksSpeed" : {
+								//						"addInfo" : 0,
+								"type" : "STACKS_SPEED",
+								"val" : -25,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							}
+						}
 					}
 				}
 			},
