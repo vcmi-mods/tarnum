@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install jstyleson
-        run: sudo apt install python3-jstyleson
+        run: sudo apt-get update && sudo apt-get install -y python3-jstyleson
 
       - name: Validate JSON syntax
         id: validate
