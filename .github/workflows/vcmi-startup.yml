@@ -1,0 +1,108 @@
+name: VCMI 1.8 Startup QA
+on:
+  push:
+    branches: [vcmi-1.8]
+  pull_request:
+    branches: [vcmi-1.8]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  startup:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [base, drifter, forge, hota, factory, refugee-factory]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install VCMI
+        run: |
+          sudo add-apt-repository -y ppa:vcmi/vcmi-latest
+          sudo apt-get update
+          sudo apt-get install -y vcmi-1.8 p7zip-full
+      - name: Install placeholder data
+        run: |
+          mkdir -p ~/.local/share/vcmi/Mods ~/.config/vcmi
+          wget -q https://github.com/vcmi-mods/vcmi-test-data/releases/download/v2.0/heroes3.7z
+          7za x -o"$HOME/.local/share/vcmi/" heroes3.7z
+          ln -s "$PWD/tarnum" ~/.local/share/vcmi/Mods/tarnum
+      - name: Install pinned dependencies and configure preset
+        env:
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          python3 - <<'PY'
+          import os, json, subprocess
+          from pathlib import Path
+          root=Path.home()/'.local/share/vcmi/Mods'
+          variant=os.environ['VARIANT']
+          enabled={'tarnum': set()}
+          pins={
+              'neutral-heroes': ('neutral-heroes','ea838ada3d0568c2204d00b170192d4ceba4c471',''),
+              'forge': ('forge','17be2181540806bc06b792512d46bd93e567c7bb',''),
+              'hota': ('horn-of-the-abyss','04b564bda713deb284188bc2ec1528365933e696',''),
+              'factory-creatures': ('factory-creatures','708fa2ed2bf6110466e355dee98fd34d3e592ece','factory-creatures'),
+              # Candidate from the Refugee migration PR, not the old release.
+              'refugee-town': ('refugee-town','094a465fa1be4232ca17365d74bb7a24bb7fc68b',''),
+          }
+          if variant=='drifter':
+              enabled['neutral-heroes']=set()
+              enabled['tarnum'].add('tarnumdriter')
+          if variant=='forge':
+              enabled['forge']=set()
+              enabled['tarnum'].add('tarnumforge')
+          if variant in ('hota','factory','refugee-factory'):
+              enabled['hota']={'cannon','cove','neutralcreatures','mapobjects','wastelandterrain','newgraphics','heroes3datapatch'}
+          if variant in ('hota','factory'):
+              enabled['hota'].add('factory')
+              enabled['tarnum'].update({'tarnumfactory','tarnumcove'})
+          if variant=='hota':
+              enabled['hota'].update({'bulwark','highlandsterrain'})
+              enabled['tarnum'].add('tarnumbulwark')
+          if variant in ('factory','refugee-factory'):
+              enabled['factory-creatures']={'factory','hotacomparatibilitypatch','factorywiki','factorywiki.townwiki'}
+              enabled['tarnum'].add('tarnumfactoryunofficial')
+          if variant=='factory':
+              enabled['factory-creatures'].update({'factorypatch','factorypatch.tarnumpatch'})
+          if variant=='refugee-factory':
+              enabled['refugee-town']={'hota'}
+              enabled['tarnum'].add('tarnumrefugee')
+              enabled['factory-creatures'].update({'refugeepatch','refugeepatch.tarnumrefugeepatch'})
+          for mod in enabled:
+              if mod=='tarnum': continue
+              repo,sha,subdir=pins[mod]
+              dest=Path(os.environ['RUNNER_TEMP'])/('dep-'+mod)
+              subprocess.run(['git','init',str(dest)],check=True)
+              subprocess.run(['git','-C',str(dest),'remote','add','origin','https://github.com/vcmi-mods/'+repo+'.git'],check=True)
+              subprocess.run(['git','-C',str(dest),'fetch','--depth=1','origin',sha],check=True)
+              subprocess.run(['git','-C',str(dest),'checkout','--detach','FETCH_HEAD'],check=True)
+              (root/mod).symlink_to(dest/subdir, target_is_directory=True)
+          settings={}
+          for mod,active in enabled.items():
+              folder=root/mod
+              assert (folder/'mod.json').is_file(), folder
+              keys=set()
+              for p in folder.rglob('mod.json'):
+                  parts=p.parent.relative_to(folder).parts
+                  if parts and parts[0].lower()=='mods':
+                      keys.add('.'.join(x.lower() for x in parts if x.lower()!='mods'))
+              assert active <= keys, (mod,active-keys)
+              settings[mod]={k:k in active for k in sorted(keys)}
+          preset={'activePreset':'default','presets':{'default':{'mods':['vcmi','core',*enabled],'settings':settings}}}
+          (Path.home()/'.config/vcmi/modSettings.json').write_text(json.dumps(preset))
+          Path('expected-mods.txt').write_text('\n'.join(enabled)+'\n'+'\n'.join(mod+'.'+k for mod,active in enabled.items() for k in sorted(active))+'\n')
+          print(json.dumps(preset,indent=2))
+          PY
+      - name: Validate startup
+        run: |
+          set +e
+          vcmiserver --dummy-run > startup.log 2> error.log
+          rc=$?
+          set -e
+          cat startup.log error.log
+          test "$rc" -eq 0
+          grep -F 'All game content loaded' startup.log
+          while IFS= read -r mod; do
+            grep -Fi "Loading mod: OK ($mod)" startup.log
+          done < expected-mods.txt
+          test ! -s error.log

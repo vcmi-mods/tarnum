@@ -63,9 +63,21 @@
 					]
 				},
 				"acidDread" : {
-					"type" : "ACID_BREATH",
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "acidBreathDamage",
+					"val" : 20,
+					"limiters" : [
+						{
+							"creature" : "hotaDreadnought",
+							"includeUpgrades" : true,
+							"type" : "CREATURE_TYPE_LIMITER"
+						}
+					]
+				},
+				"acidDreadDamage" : {
+					"type" : "SPECIFIC_SPELL_POWER",
+					"subtype" : "acidBreathDamage",
 					"val" : 15,
-					"addInfo" : 20,
 					"limiters" : [
 						{
 							"creature" : "hotaDreadnought",

@@ -51,9 +51,13 @@
 		"specialty" : {
 			"bonuses" : {
 				"forceField" : {
-					"type" : "ENCHANTED",
-					"subtype" : "forceField",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
 					"val" : 2,
+					"addInfo" : {
+						"spell" : "forceField",
+						"massive" : false
+					},
 					"limiters" : [
 						{
 							"creature" : "alien",
