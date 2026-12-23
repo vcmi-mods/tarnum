@@ -1,7 +1,7 @@
 {
-	"ruins-town:rn_evasion": {
-		"patches": {
-			"append": "combat/tarnumEvasionWildlands.lua"
+	"ruins-town:rn_evasion" : {
+		"patches" : {
+			"append" : "combat/tarnumEvasionWildlands.lua"
 		}
 	}
 }

@@ -1,17 +1,17 @@
 {
-  "name": "Tarnum is back to Bulwark",
-  "description": "This mod adds Tarnum as a playable hero for Bulwark (Elder). In order to play, Bulwark town mod must be installed!",
-  "author": "Kurek, avatar",
-  "contact": "http://forum.vcmi.eu/viewtopic.php?t=798",
-  "version": "1.0.0",
-  "modType": "Compatibility",
-  "depends": [
-    "hota.bulwark"
-  ],
-  "heroes": [
-    "config/Tarnum/TarnumChieftain.json"
-  ],
-  "scripts": [
-    "config/Tarnum/runemasterBinding.json"
-  ]
+	"name" : "Tarnum is back to Bulwark",
+	"description" : "This mod adds Tarnum as a playable hero for Bulwark (Elder). In order to play, Bulwark town mod must be installed!",
+	"author" : "Kurek, avatar",
+	"contact" : "http://forum.vcmi.eu/viewtopic.php?t=798",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.bulwark"
+	],
+	"heroes" : [
+		"config/Tarnum/TarnumChieftain.json"
+	],
+	"scripts" : [
+		"config/Tarnum/runemasterBinding.json"
+	]
 }

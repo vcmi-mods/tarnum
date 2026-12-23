@@ -1,13 +1,13 @@
 {
-	"name": "HotA Game Balance: Tarnum (Modern)",
-	"description": "Each hero level adds 20% of the base Evasion chance, rounded to the nearest percentage point. Maximum chance: 50%.",
-	"version": "1.2.0",
-	"modType": "Compatibility",
-	"author": "avatar, andruids",
-	"depends": [
+	"name" : "HotA Game Balance: Tarnum (Modern)",
+	"description" : "Each hero level adds 20% of the base Evasion chance, rounded to the nearest percentage point. Maximum chance: 50%.",
+	"version" : "1.2.0",
+	"modType" : "Compatibility",
+	"author" : "avatar, andruids",
+	"depends" : [
 		"hota.gamebalance.heroes"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/Tarnum/04modern/hotaTarnum.json"
 	]
 }

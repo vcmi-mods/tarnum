@@ -71,7 +71,7 @@
 					"type" : "SPECIFIC_SPELL_POWER",
 					"subtype" : "acidBreathDamage",
 					"val" : 15
-				},				
+				},
 				"reduceDefence" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "acidBreath",

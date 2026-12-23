@@ -1,19 +1,19 @@
 {
-	"name": "Tarnum the Hunter (Wildlands)",
-	"description": "Adds Tarnum as a playable Hunter specializing in Evasion.",
-	"version": "1.2.0",
-	"author": "avatar, andruids",
-	"modType": "Compatibility",
-	"depends": [
+	"name" : "Tarnum the Hunter (Wildlands)",
+	"description" : "Adds Tarnum as a playable Hunter specializing in Evasion.",
+	"version" : "1.2.0",
+	"author" : "avatar, andruids",
+	"modType" : "Compatibility",
+	"depends" : [
 		"ruins-town.03wildlands"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/Tarnum/03wildlands/tarnumHunter.json"
 	],
-	"bonuses": [
+	"bonuses" : [
 		"config/Tarnum/03wildlands/bonus.json"
 	],
-	"scripts": [
+	"scripts" : [
 		"config/Tarnum/03wildlands/scripts.json"
 	]
 }

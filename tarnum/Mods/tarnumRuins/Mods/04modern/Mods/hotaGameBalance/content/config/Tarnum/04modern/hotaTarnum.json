@@ -1,20 +1,20 @@
 {
-	"tarnum.tarnumruins.04modern:tarnumHunter": {
-		"specialty": {
-			"bonuses": {
-				"evasionGrowth": {
-					"val": 20
+	"tarnum.tarnumruins.04modern:tarnumHunter" : {
+		"specialty" : {
+			"bonuses" : {
+				"evasionGrowth" : {
+					"val" : 20
 				},
-				"evasionCap": {
-					"type": "TARNUM_RUINS_EVASION_CAP",
-					"val": 50
+				"evasionCap" : {
+					"type" : "TARNUM_RUINS_EVASION_CAP",
+					"val" : 50
 				}
 			}
 		},
-		"texts": {
-			"specialty": {
-				"description": "Each hero level adds 20% of the base Evasion chance, rounded to the nearest percentage point. Maximum chance: 50%.",
-				"tooltip": "Evasion: +20% of base chance per level, capped at 50%."
+		"texts" : {
+			"specialty" : {
+				"description" : "Each hero level adds 20% of the base Evasion chance, rounded to the nearest percentage point. Maximum chance: 50%.",
+				"tooltip" : "Evasion: +20% of base chance per level, capped at 50%."
 			}
 		}
 	}

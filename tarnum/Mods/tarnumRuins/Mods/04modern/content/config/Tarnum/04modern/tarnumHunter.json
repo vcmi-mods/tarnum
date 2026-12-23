@@ -1,58 +1,58 @@
 {
-	"tarnumHunter": {
-		"army": [
+	"tarnumHunter" : {
+		"army" : [
 			{
-				"creature": "ruins-town.04modern:rn_creature_lvl1",
-				"max": 25,
-				"min": 15
+				"creature" : "ruins-town.04modern:rn_creature_lvl1",
+				"max" : 25,
+				"min" : 15
 			},
 			{
-				"creature": "ruins-town.04modern:rn_creature_lvl2",
-				"max": 9,
-				"min": 7
+				"creature" : "ruins-town.04modern:rn_creature_lvl2",
+				"max" : 9,
+				"min" : 7
 			},
 			{
-				"creature": "ruins-town.04modern:rn_creature_lvl3",
-				"max": 6,
-				"min": 4
+				"creature" : "ruins-town.04modern:rn_creature_lvl3",
+				"max" : 6,
+				"min" : 4
 			}
 		],
-		"female": false,
-		"class": "ruins-town.04modern:rn_might",
-		"images": {
-			"specialtySmall": "Tarnum/tarnumHunter/spec-small.png",
-			"specialtyLarge": "Tarnum/tarnumHunter/spec-large.png",
-			"large": "Tarnum/tarnumHunter/portrait-large.png",
-			"small": "Tarnum/tarnumHunter/portrait-small.png"
+		"female" : false,
+		"class" : "ruins-town.04modern:rn_might",
+		"images" : {
+			"specialtySmall" : "Tarnum/tarnumHunter/spec-small.png",
+			"specialtyLarge" : "Tarnum/tarnumHunter/spec-large.png",
+			"large" : "Tarnum/tarnumHunter/portrait-large.png",
+			"small" : "Tarnum/tarnumHunter/portrait-small.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "pathfinding"
+				"level" : "basic",
+				"skill" : "pathfinding"
 			},
 			{
-				"level": "basic",
-				"skill": "ruins-town.04modern:evasion"
+				"level" : "basic",
+				"skill" : "ruins-town.04modern:evasion"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"evasionGrowth": {
-					"type": "TARNUM_RUINS_EVASION_GROWTH",
-					"val": 5,
-					"updater": "TIMES_HERO_LEVEL"
+		"specialty" : {
+			"bonuses" : {
+				"evasionGrowth" : {
+					"type" : "TARNUM_RUINS_EVASION_GROWTH",
+					"val" : 5,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		},
-		"texts": {
-			"biography": "Judged by the Ancestors as unworthy of entering Paradise, Tarnum wanders the land seeking redemption for the crimes of his past. He's the Immortal Hero, a timeless protector, but personally troubled by the doubt that he can ever make up for the tremendous wrongs he performed in his youth.",
-			"name": "Tarnum",
-			"specialty": {
-				"tooltip": "Secondary Skill Bonus: Evasion",
-				"name": "Evasion",
-				"description": "Each hero level increases the chance to trigger Evasion by 5% of its base chance, rounded to the nearest percentage point (maximum 100%)."
+		"texts" : {
+			"biography" : "Judged by the Ancestors as unworthy of entering Paradise, Tarnum wanders the land seeking redemption for the crimes of his past. He's the Immortal Hero, a timeless protector, but personally troubled by the doubt that he can ever make up for the tremendous wrongs he performed in his youth.",
+			"name" : "Tarnum",
+			"specialty" : {
+				"tooltip" : "Secondary Skill Bonus: Evasion",
+				"name" : "Evasion",
+				"description" : "Each hero level increases the chance to trigger Evasion by 5% of its base chance, rounded to the nearest percentage point (maximum 100%)."
 			}
 		},
-		"special": false
+		"special" : false
 	}
 }

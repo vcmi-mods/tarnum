@@ -1,72 +1,72 @@
 {
-  "tarnumChieftain": {
-    "class": "chieftain",
-    "female": false,
-    "special": false,
-    "texts": {
-      "name": "Tarnum",
-      "biography": "Judged by the Ancestors as unworthy of entering Paradise, Tarnum wanders the land seeking redemption for the crimes of his past. He's the Immortal Hero, a timeless protector, but personally troubled by the doubt that he can ever make up for the tremendous wrongs he performed in his youth.",
-      "specialty": {
-        "description": "Units with Runes gain 4 Rune Levels instead of 3 when defending (up to their normal Rune Level cap). Yeti Runemasters are unaffected.",
-        "tooltip": "Secondary Skill Bonus: Runes",
-        "name": "Runemaster"
-      }
-    },
-    "images": {
-      "specialtySmall": "Tarnum/TarnumChieftain/spec-small.bmp",
-      "specialtyLarge": "Tarnum/TarnumChieftain/spec-large.bmp",
-      "large": "Tarnum/TarnumChieftain/portrait-large.bmp",
-      "small": "Tarnum/TarnumChieftain/portrait-small.bmp"
-    },
-    "army": [
-      {
-        "creature": "kobold",
-        "min": 20,
-        "max": 30
-      },
-      {
-        "creature": "mountainRam",
-        "min": 6,
-        "max": 8
-      },
-      {
-        "creature": "snowElf",
-        "min": 3,
-        "max": 5
-      }
-    ],
-    "skills": [
-      {
-        "skill": "pathfinding",
-        "level": "basic"
-      },
-      {
-        "skill": "hota.bulwark:runes",
-        "level": "basic"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "runeDefend": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "tarnumRuneDefend",
-          "val": 1,
-          "limiters": [
-            "allOf",
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "RUNE_LEVEL_CAP"
-            },
-            [
-              "noneOf",
-              {
-                "type": "CREATURE_TYPE_LIMITER",
-                "creature": "hota.bulwark:yetiRunemaster"
-              }
-            ]
-          ]
-        }
-      }
-    }
-  }
+	"tarnumChieftain" : {
+		"class" : "chieftain",
+		"female" : false,
+		"special" : false,
+		"texts" : {
+			"name" : "Tarnum",
+			"biography" : "Judged by the Ancestors as unworthy of entering Paradise, Tarnum wanders the land seeking redemption for the crimes of his past. He's the Immortal Hero, a timeless protector, but personally troubled by the doubt that he can ever make up for the tremendous wrongs he performed in his youth.",
+			"specialty" : {
+				"description" : "Units with Runes gain 4 Rune Levels instead of 3 when defending (up to their normal Rune Level cap). Yeti Runemasters are unaffected.",
+				"tooltip" : "Secondary Skill Bonus: Runes",
+				"name" : "Runemaster"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "Tarnum/TarnumChieftain/spec-small.bmp",
+			"specialtyLarge" : "Tarnum/TarnumChieftain/spec-large.bmp",
+			"large" : "Tarnum/TarnumChieftain/portrait-large.bmp",
+			"small" : "Tarnum/TarnumChieftain/portrait-small.bmp"
+		},
+		"army" : [
+			{
+				"creature" : "kobold",
+				"min" : 20,
+				"max" : 30
+			},
+			{
+				"creature" : "mountainRam",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "snowElf",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "pathfinding",
+				"level" : "basic"
+			},
+			{
+				"skill" : "hota.bulwark:runes",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"runeDefend" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "tarnumRuneDefend",
+					"val" : 1,
+					"limiters" : [
+						"allOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "RUNE_LEVEL_CAP"
+						},
+						[
+							"noneOf",
+							{
+								"type" : "CREATURE_TYPE_LIMITER",
+								"creature" : "hota.bulwark:yetiRunemaster"
+							}
+						]
+					]
+				}
+			}
+		}
+	}
 }
