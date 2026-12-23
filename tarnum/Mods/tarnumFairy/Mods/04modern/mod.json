@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Diviner (Fairy Modern)",
+	"description" : "Adds Tarnum to Fairy Modern as a playable Diviner.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"fairy-town.04modern"
+	],
+	"heroes" : [
+		"config/Tarnum/04modern/TarnumDiviner.json"
+	]
+}

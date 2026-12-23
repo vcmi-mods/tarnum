@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Diviner (Fairy Highlands)",
+	"description" : "Adds Tarnum to Fairy Highlands as a playable Diviner.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"fairy-town.02highlands"
+	],
+	"heroes" : [
+		"config/Tarnum/02highlands/TarnumDiviner.json"
+	]
+}

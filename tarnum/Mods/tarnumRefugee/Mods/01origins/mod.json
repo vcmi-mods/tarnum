@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Wanderer (Refugee Origins)",
+	"description" : "Adds Tarnum to Refugee Origins as a playable Wanderer.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"refugee-town.01origins"
+	],
+	"heroes" : [
+		"config/Tarnum/01origins/TarnumWanderer.json"
+	]
+}

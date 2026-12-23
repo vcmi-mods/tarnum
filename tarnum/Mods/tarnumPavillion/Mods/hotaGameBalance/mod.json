@@ -1,0 +1,14 @@
+{
+	"name" : "HotA Game Balance: Vizier",
+	"description" : "Adjusts Tarnum specialties for HotA Game Balance (Heroes).",
+	"author" : "VCMI community",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.gamebalance.heroes",
+		"new-pavilion"
+	],
+	"heroes" : [
+		"config/Tarnum/HotABalance/tarnum_tarnumpavillion.json"
+	]
+}

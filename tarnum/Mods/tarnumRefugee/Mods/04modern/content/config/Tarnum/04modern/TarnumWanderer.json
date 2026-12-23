@@ -1,0 +1,97 @@
+{
+	"tarnumrfghcWanderer" : {
+		"class" : "refugee-town.04modern:rfghcWandererM",
+		"female" : false,
+		"special" : false,
+		"texts" : {
+			"name" : "Tarnum",
+			"biography" : "Judged by the Ancestors as unworthy of entering Paradise, Tarnum wanders the land seeking redemption for the crimes of his past. He's the Immortal Hero, a timeless protector, but personally troubled by the doubt that he can ever make up for the tremendous wrongs he performed in his youth.",
+			"specialty" : {
+				"description" : "Tarnum can transform Rusty Dragolems into Angra Mainyus and Dragolems into Ahrimans, and reverse either transformation.",
+				"tooltip" : "Creature Bonus: Dragolems/Ahrimans",
+				"name" : "Morphism"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "Tarnum/TarnumWanderer/spec-small.bmp",
+			"specialtyLarge" : "Tarnum/TarnumWanderer/spec-large.bmp",
+			"large" : "Tarnum/TarnumWanderer/portrait-large.bmp",
+			"small" : "Tarnum/TarnumWanderer/portrait-small.bmp"
+		},
+		"army" : [
+			{
+				"creature" : "refugee-town.04modern:rfgcOvercomer",
+				"max" : 25,
+				"min" : 15
+			},
+			{
+				"creature" : "core:rogue",
+				"max" : 7,
+				"min" : 4
+			},
+			{
+				"creature" : "refugee-town.04modern:rfgcVagabond",
+				"max" : 3,
+				"min" : 2
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "logistics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"RFGCL7A1toRFGCL7B1" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.04modern:rfgcDragolem",
+							"includeUpgrades" : false
+						}
+					],
+					"addInfo" : "refugee-town.04modern:rfgcAngraMainyu"
+				},
+				"RFGCL7B1toRFGCL7A1" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.04modern:rfgcAngraMainyu",
+							"includeUpgrades" : false
+						}
+					],
+					"addInfo" : "refugee-town.04modern:rfgcDragolem"
+				},
+				"RFGCL7A2toRFGCL7B2" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.04modern:rfgcDragolemUp",
+							"includeUpgrades" : false
+						}
+					],
+					"addInfo" : "refugee-town.04modern:rfgcAhriman"
+				},
+				"RFGCL7B2toRFGCL7A2" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "refugee-town.04modern:rfgcAhriman",
+							"includeUpgrades" : false
+						}
+					],
+					"addInfo" : "refugee-town.04modern:rfgcDragolemUp"
+				}
+			}
+		}
+	}
+}

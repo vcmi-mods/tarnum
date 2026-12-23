@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Wanderer (Refugee Modern)",
+	"description" : "Adds Tarnum to Refugee Modern as a playable Wanderer.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"refugee-town.04modern"
+	],
+	"heroes" : [
+		"config/Tarnum/04modern/TarnumWanderer.json"
+	]
+}

@@ -1,0 +1,86 @@
+{
+	"tarnum:tarnumKnight" : {
+		"specialty" : {
+			"stepSize" : 30,
+			"creatureLevel" : 5
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Ballistae gain 30% Attack and Defense for every 5 hero levels."
+			}
+		}
+	},
+	"tarnum:tarnumBeastmaster" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Basilisks and Greater Basilisks gain +1 Speed and 20% Attack and Defense for every 4 hero levels."
+			}
+		}
+	},
+	"tarnum:tarnumOverlord" : {
+		"specialty" : {
+			"base" : {
+				"val" : 10
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "All dragons gain +10 Attack and +10 Defense."
+			}
+		}
+	},
+	"tarnum:tarnumDemoniac" : {
+		"specialty" : {
+			"bonuses" : {
+				"attack" : {
+					"val" : 10
+				},
+				"defence" : {
+					"val" : 10
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Devils and Arch Devils gain +10 Attack, +10 Defense and +1 Speed."
+			}
+		}
+	},
+	"tarnum:tarnumPlaneswalker" : {
+		"specialty" : {
+			"bonuses" : {
+				"attack" : {
+					"val" : 10
+				},
+				"defence" : {
+					"val" : 10
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Firebirds and Phoenixes gain +10 Attack, +10 Defense and 10% Health."
+			}
+		}
+	},
+	"tarnum:tarnumDeathKnight" : {
+		"specialty" : {
+			"bonuses" : {
+				"attack" : {
+					"val" : 10
+				},
+				"defence" : {
+					"val" : 10
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Bone Dragons and Ghost Dragons gain +10 Attack, +10 Defense and 10% Health."
+			}
+		}
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"tarnum.tarnumrefugee.03reborn:tarnumrfghcWanderer" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Angra Mainyu and Ahriman gain +1 Speed and 20% Attack and Defense for every 7 hero levels."
+			}
+		}
+	}
+}

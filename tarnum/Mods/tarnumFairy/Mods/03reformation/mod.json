@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Diviner (Fairy Reformation)",
+	"description" : "Adds Tarnum to Fairy Reformation as a playable Diviner.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"fairy-town.03reformation"
+	],
+	"heroes" : [
+		"config/Tarnum/03reformation/TarnumDiviner.json"
+	]
+}

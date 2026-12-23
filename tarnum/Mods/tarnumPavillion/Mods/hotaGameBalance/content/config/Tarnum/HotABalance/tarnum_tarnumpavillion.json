@@ -1,0 +1,27 @@
+{
+	"tarnum.tarnumpavillion:tarnumVizier" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Camel Riders and Desert Warriors gain +1 Speed and 20% Attack and Defense for every 3 hero levels. They also grant Tarnum permanent Disguise."
+			}
+		},
+		"specialty#override" : {
+			"creature" : "new-pavilion:camelRider",
+			"stepSize" : 20,
+			"creatureLevel" : 3,
+			"bonuses" : {
+				"disguised" : {
+					"type" : "DISGUISED",
+					"val" : 3,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "new-pavilion:camelRider",
+							"includeUpgrades" : true
+						}
+					]
+				}
+			}
+		}
+	}
+}

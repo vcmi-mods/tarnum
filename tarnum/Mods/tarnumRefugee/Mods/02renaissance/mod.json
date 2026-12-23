@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Wanderer (Refugee Renaissance)",
+	"description" : "Adds Tarnum to Refugee Renaissance as a playable Wanderer.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"refugee-town.02renaissance"
+	],
+	"heroes" : [
+		"config/Tarnum/02renaissance/TarnumWanderer.json"
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"name" : "HotA Game Balance: Wanderer (Renaissance)",
+	"description" : "Adjusts Tarnum specialties for HotA Game Balance (Heroes).",
+	"author" : "VCMI community",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.gamebalance.heroes"
+	],
+	"heroes" : [
+		"config/Tarnum/HotABalance/tarnum_tarnumrefugee_02renaissance.json"
+	]
+}

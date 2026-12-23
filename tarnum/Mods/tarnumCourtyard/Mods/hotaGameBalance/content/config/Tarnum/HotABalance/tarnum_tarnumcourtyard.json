@@ -1,0 +1,19 @@
+{
+	"tarnum.tarnumcourtyard:tarnumPhilosopher" : {
+		"specialty" : {
+			"bonuses" : {
+				"attack" : {
+					"val" : 10
+				},
+				"defence" : {
+					"val" : 10
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Jabberwocks and Monstrous Jabberwocks gain +10 Attack, +10 Defense and +1 Speed. Tarnum casts Summon Apparitions at the start of combat."
+			}
+		}
+	}
+}

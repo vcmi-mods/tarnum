@@ -1,9 +1,9 @@
 {
 	"name" : "Tarnum is back to Fairy",
-	"description" : "This mod adds Tarnum as a playable hero for Fairy (Diviner). In order to play, Fairy town mod must be installed!",
+	"description" : "Enable the Tarnum submod matching your active Fairy edition.",
 	"author" : "avatar, FallainBlack",
 	"contact" : "",
-	"version" : "1.0.0",
+	"version" : "1.1.0",
 	"modType" : "Compatibility",
 	"depends" : [
 		"fairy-town"
@@ -11,9 +11,9 @@
 	"changelog" : {
 		"1.0.0" : [
 			"Initial release"
+		],
+		"1.1.0" : [
+			"Support for the Fairy Legacy Collection."
 		]
-	},
-	"heroes" : [
-		"config/Tarnum/TarnumDiviner.json"
-	]
+	}
 }

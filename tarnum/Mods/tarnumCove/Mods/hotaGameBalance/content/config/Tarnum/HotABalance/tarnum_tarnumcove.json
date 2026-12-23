@@ -1,0 +1,19 @@
+{
+	"tarnum.tarnumcove:tarnumCaptain" : {
+		"specialty" : {
+			"bonuses" : {
+				"attack" : {
+					"val" : 10
+				},
+				"defence" : {
+					"val" : 10
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Sea Serpents and Haspids gain +10 Attack, +10 Defense and +1 Speed."
+			}
+		}
+	}
+}

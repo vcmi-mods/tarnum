@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Wanderer (Refugee Reborn)",
+	"description" : "Adds Tarnum to Refugee Reborn as a playable Wanderer.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"refugee-town.03reborn"
+	],
+	"heroes" : [
+		"config/Tarnum/03reborn/TarnumWanderer.json"
+	]
+}

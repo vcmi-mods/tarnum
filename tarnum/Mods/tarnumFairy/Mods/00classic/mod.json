@@ -1,0 +1,13 @@
+{
+	"name" : "Tarnum the Diviner (Fairy Classic)",
+	"description" : "Adds Tarnum to Fairy Classic as a playable Diviner.",
+	"author" : "avatar, FallainBlack",
+	"version" : "1.1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"fairy-town.00classic"
+	],
+	"heroes" : [
+		"config/Tarnum/00classic/TarnumDiviner.json"
+	]
+}
