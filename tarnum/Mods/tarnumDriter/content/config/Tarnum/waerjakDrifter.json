@@ -43,13 +43,10 @@
 		"specialty" : {
 			"bonuses" : {
 				"slayer" : {
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"val" : 3,
-					"addInfo" : {
-						"spell" : "slayer",
-						"massive" : false
-					}
+						"type" : "BATTLE_EVENT_TRIGGER",
+						"subtype" : "enchanted",
+						"val" : 2,
+						"addInfo" : { "spell" : "core:slayer" }
 				}
 			}
 		},

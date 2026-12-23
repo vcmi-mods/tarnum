@@ -1,0 +1,13 @@
+{
+  "tarnumRuneDefend": {
+    "implements": "battleEvent",
+    "script": "combat/tarnumRuneDefend.lua",
+    "patches": [],
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "priority": 510,
+    "description": "Tarnum: raises Defend pending Rune Level gain to 4, using Bulwark's existing ACTION_FINISHED flush."
+  }
+}

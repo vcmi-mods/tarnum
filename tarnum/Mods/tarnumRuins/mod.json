@@ -1,0 +1,25 @@
+{
+	"name": "Tarnum is back to Ruins",
+	"description": "Enable the Hunter submod matching your Ruins edition (Wildlands or Modern).",
+	"author": "avatar, andruids",
+	"contact": "http://heroescommunity.com/viewthread.php3?TID=46393",
+	"version": "1.2.0",
+	"modType": "Compatibility",
+	"depends": [
+		"ruins-town"
+	],
+	"changelog": {
+		"1.0.0": [
+			"Initial release"
+		],
+		"1.1.0": [
+			"Added separate Wildlands and Modern support and level scaling for Evasion."
+		],
+		"1.2.0": [
+			"Optional HotA Heroes balance patches for both Ruins editions."
+		]
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

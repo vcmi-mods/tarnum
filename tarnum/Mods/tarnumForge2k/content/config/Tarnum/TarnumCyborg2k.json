@@ -48,17 +48,21 @@
 				"skill" : "archery"
 			}
 		],
+		
 		"specialty" : {
+			"base" : {
+				"addInfo" : "heavystringer2k",
+				"type" : "SPECIAL_UPGRADE"
+			},
 			"bonuses" : {
 				"stingerstosluggers" : {
-					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "stringer2k",
-					"addInfo" : "heavystringer2k"
-				},
-				"bruiserstosluggers" : {
-					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "bruiser2k",
-					"addInfo" : "heavystringer2k"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "stringer2k",
+							"includeUpgrades" : true
+						}
+					]
 				}
 			}
 		}

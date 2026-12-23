@@ -52,21 +52,12 @@
 				"type" : "SPECIAL_UPGRADE"
 			},
 			"bonuses" : {
-				"archMage2enchanter" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "archMage",
-							"includeUpgrades" : false
-						}
-					]
-				},
 				"mage2enchanter" : {
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
 							"creature" : "mage",
-							"includeUpgrades" : false
+							"includeUpgrades" : true
 						}
 					]
 				},
@@ -75,16 +66,7 @@
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
 							"creature" : "monk",
-							"includeUpgrades" : false
-						}
-					]
-				},
-				"zealot2enchanter" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "zealot",
-							"includeUpgrades" : false
+							"includeUpgrades" : true
 						}
 					]
 				}

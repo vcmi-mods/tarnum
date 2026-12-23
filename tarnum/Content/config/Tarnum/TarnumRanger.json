@@ -61,25 +61,7 @@
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
 							"creature" : "archer",
-							"includeUpgrades" : false
-						}
-					]
-				},
-				"grandElf2sharpshooter" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "grandElf",
-							"includeUpgrades" : false
-						}
-					]
-				},
-				"marksman2sharpshooter" : {
-					"limiters" : [
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "marksman",
-							"includeUpgrades" : false
+							"includeUpgrades" : true
 						}
 					]
 				},
@@ -88,7 +70,7 @@
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
 							"creature" : "woodElf",
-							"includeUpgrades" : false
+							"includeUpgrades" : true
 						}
 					]
 				}
